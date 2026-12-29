@@ -70,7 +70,7 @@ const SIGNUP_URL = "";   // form address from your email service
 const EMAIL = "";        // where artists send tracks
 // embed = the src="..." link from Spotify, SoundCloud or YouTube's embed code
 const TRACKS = [
-  {title:"Your first track", artist:"Artist", note:"Why it made the cut, in one or two sentences.", embed:""},
+  {title:"Closing Night", artist:"The Weeknd", note:"First pick of the week.", embed:"https://www.youtube.com/embed/JkDHARbprq8"},
   {title:"Your second track", artist:"Artist", note:"What moment is it for?", embed:""},
   {title:"Your third track", artist:"Artist", note:"What should people listen for?", embed:""},
   {title:"Your fourth track", artist:"Artist", note:"Where did you find it?", embed:""},

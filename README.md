@@ -71,10 +71,10 @@ const EMAIL = "";        // where artists send tracks
 // embed = the src="..." link from Spotify, SoundCloud or YouTube's embed code
 const TRACKS = [
   {title:"Closing Night", artist:"The Weeknd", note:"First pick of the week.", embed:"https://www.youtube.com/embed/JkDHARbprq8"},
-  {title:"Your second track", artist:"Artist", note:"What moment is it for?", embed:""},
-  {title:"Your third track", artist:"Artist", note:"What should people listen for?", embed:""},
-  {title:"Your fourth track", artist:"Artist", note:"Where did you find it?", embed:""},
-  {title:"Your fifth track", artist:"Artist", note:"Why does it close the list?", embed:""}
+  {title:"Dreams", artist:"Prospa", note:"Three plays in a row in my recent listening.", embed:"https://open.spotify.com/embed/track/4F1J5Y890NaaTUOumYzYUX"},
+  {title:"Over You", artist:"Josh Baker", note:"From the Breaking Point EP.", embed:""},
+  {title:"Pressure", artist:"Tommy Phillips", note:"UK house, built around a mandolin sample found in Nanjing.", embed:"https://open.spotify.com/embed/track/2cVwPi5aYMCP4R0ZtHSnaA"},
+  {title:"DON'T BELIEVE IT", artist:"John Summit", note:"From CTRL ESCAPE.", embed:"https://open.spotify.com/embed/track/2YhKg5CZZ01CcdfO90D0lV"}
 ];
 // ==========================
 

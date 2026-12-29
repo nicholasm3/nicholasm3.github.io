@@ -64,7 +64,7 @@ const SIGNUP_URL = "";   // form address from your email service
 const EMAIL = "";        // where artists send tracks
 // embed = the src="..." link from Spotify, SoundCloud or YouTube's embed code
 const TRACKS = [
-  {title:"Closing Night", artist:"The Weeknd", note:"", embed:"https://www.youtube.com/embed/JkDHARbprq8"},
+  {title:"True", artist:"Clementine Douglas", note:"", embed:"https://open.spotify.com/embed/track/21SUW6VqiPSwSumXMPYQtz?si=3d2efcdbd24040af"},
   {title:"Dreams", artist:"Prospa", note:"From Free Your Mind.", embed:"https://open.spotify.com/embed/track/4F1J5Y890NaaTUOumYzYUX"},
   {title:"Over You", artist:"Josh Baker", note:"From the Breaking Point EP.", embed:""},
   {title:"Pressure", artist:"Tommy Phillips", note:"UK house, built around a mandolin sample found in Nanjing.", embed:"https://open.spotify.com/embed/track/2cVwPi5aYMCP4R0ZtHSnaA"},
